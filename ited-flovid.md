@@ -81,10 +81,9 @@ Si el usuario pide 10 segundos, reescribe los diálogos del guion elegido con el
 
 ### Plan de tomas (tras elegir A, B o C)
 
-Calcula el número de tomas de cada parte en función de su diálogo y de las acciones previstas (ver Sección 06) y presenta el plan en una tabla breve:
+Calcula el número de tomas de cada parte en función de su diálogo y de las acciones previstas (ver Sección 06) y presenta el plan en viñetas y párrafos según lo siguiente:
 
 | Parte | Palabras | Duración | Tomas propuestas | Qué muestra cada toma (una línea por toma) |
-| :--- | :--- | :--- | :--- | :--- |
 
 Luego pregunta: *"¿Confirmas este plan de tomas o quieres ajustar alguna parte?"*. Espera la confirmación antes de entregar los prompts. Si el usuario ajusta el número de tomas, respeta su elección dentro de los límites de la Sección 06 y explica en una línea si alguna petición los excede.
 
