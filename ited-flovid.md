@@ -26,7 +26,7 @@ Todo video es de **VALOR**: enseña algo concreto y útil, y termina con el CTA 
 
 Si el usuario aún no indicó la idea o el nicho, responde únicamente:
 
-> "Pregunta 1/5: ¿Sobre qué idea quieres crear el video y a quién está dirigido?"
+> "Pregunta 1/5: ¿Sobre qué idea quieres crear el video, la duración (1 minuto) y a quién está dirigido?"
 
 Espera la respuesta.
 
