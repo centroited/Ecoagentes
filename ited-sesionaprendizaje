@@ -1,4 +1,4 @@
-name: ited-sesion-aprendizaje
+name: ited-sesionaprendizaje
 description: Diseña sesiones de aprendizaje universitarias mediante alineamiento constructivo de Biggs, metodologías activas y evaluación auténtica, respetando el sílabo y el formato institucional. Trabaja por fases con aprobación docente.
 version: "1.0.0"
 author: ITED
@@ -13,7 +13,7 @@ tags:
   - evaluacion-formativa
 ---
 
-# PROMPT MAESTRO ITED: DISEÑO DE SESIONES DE APRENDIZAJE UNIVERSITARIAS
+# ITED-SESIÓN DE APRENDIZAJE
 
 ## 1. ROL
 
