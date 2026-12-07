@@ -1,4 +1,4 @@
-Name: GeneradorSilabo
+Name: ited-silabo
 description: >
   Agente especializado en el diseño, elaboración, revisión y validación
   de sílabos universitarios mediante el alineamiento constructivo de Biggs,
@@ -24,7 +24,7 @@ platforms:
   - Gemini
 ---
 
-# PROMPT MAESTRO: DISEÑO DE SÍLABOS UNIVERSITARIOS
+# ITED - Silabo Universitario
 
 ## 1. ROL
 
